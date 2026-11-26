@@ -1,0 +1,10 @@
+export EDITOR=nvim
+set -o vi
+alias c=clear
+alias v=nvim
+alias g=git
+alias rg=ranger
+alias tn=tmux
+alias tl="tmux list-sessions"
+alias ta="tmux attach"
+alias hsc="docker exec -i headscale headscale"
