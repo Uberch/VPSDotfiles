@@ -1,0 +1,17 @@
+[init]
+	defaultBranch = main
+[alias]
+	a = add
+	c = commit
+	rs = restore
+	b = branch
+	d = diff
+	p = push
+	pl = pull
+	co = checkout
+	s = status
+	st = stash
+	f = fetch
+[user]
+	email = vam.molch@gmail.com
+	name = Uberch
